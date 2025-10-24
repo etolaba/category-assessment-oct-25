@@ -1,0 +1,50 @@
+[
+  {
+    "Id": 100,
+    "ParentId": -1,
+    "Name": "Root A",
+    "Keywords": "RootKeywords"
+  },
+  {
+    "Id": 200,
+    "ParentId": -1,
+    "Name": "Root B",
+    "Keywords": "Teaching"
+  },
+  {
+    "Id": 101,
+    "ParentId": 100,
+    "Name": "Child A1",
+    "Keywords": ""
+  },
+  {
+    "Id": 102,
+    "ParentId": 100,
+    "Name": "Child A2",
+    "Keywords": null
+  },
+  {
+    "Id": 201,
+    "ParentId": 200,
+    "Name": "Computer",
+    "Keywords": ""
+  },
+  {
+    "Id": 103,
+    "ParentId": 101,
+    "Name": "Grandchild A1.1",
+    "Keywords": ""
+  },
+  {
+    "Id": 109,
+    "ParentId": 102,
+    "Name": "Grandchild A2.1",
+    "Keywords": ""
+  },
+  {
+    "Id": 202,
+    "ParentId": 201,
+    "Name": "Operating System",
+    "Keywords": ""
+  }
+]
